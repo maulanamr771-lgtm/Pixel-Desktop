@@ -1,0 +1,13 @@
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Data pribadi / hasil sinkronisasi (jangan di-upload)
+data.json
+wallpaper/*.log
+*.log
+
+# Editor
+.vscode/
+.idea/
